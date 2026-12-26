@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "config_name": "jamovi_remote_ads",
+  "updated_at": "2026-12-26T00:00:00Z",
+  "ads_enabled": true,
+  "test_mode": false,
+  "admob": {
+    "app_id": "REPLACE_WITH_YOUR_ADMOB_APP_ID",
+    "android_app_id_configured_natively": true,
+    "note": "App ID is configured in AndroidManifest.xml / Flutter Google Mobile Ads setup. It is not an Ad Unit ID."
+  },
+  "fetch": {
+    "enabled": true,
+    "remote_config_url": "REPLACE_WITH_GITHUB_RAW_JSON_URL",
+    "refresh_interval_minutes": 60,
+    "cache_last_successful_config": true,
+    "use_cached_config_on_network_error": true,
+    "timeout_seconds": 10
+  },
+  "ads": {
+    "banner": {
+      "enabled": true,
+      "position": "top",
+      "size": "banner",
+      "compact": true,
+      "reserve_space_when_loaded": true,
+      "show_on_screens": [
+        "*"
+      ],
+      "hide_on_screens": [],
+      "unit_id": "ca-app-pub-3380498514301154/7348408213"
+    },
+    "native": {
+      "enabled": true,
+      "placement": "inline",
+      "size": "small",
+      "max_height_dp": 120,
+      "show_after_content_items": 3,
+      "frequency_content_items": 8,
+      "unit_id": "ca-app-pub-3380498514301154/5652183166"
+    },
+    "interstitial": {
+      "enabled": true,
+      "show_after_user_interactions": 25,
+      "minimum_interval_seconds": 180,
+      "max_per_session": 5,
+      "show_on_app_exit": false,
+      "unit_id": "ca-app-pub-3380498514301154/2207762177"
+    },
+    "rewarded": {
+      "enabled": true,
+      "locked_features_enabled": true,
+      "unlock_only_after_reward_earned": true,
+      "require_full_completion": true,
+      "reward": {
+        "type": "unlock_content",
+        "amount": 1,
+        "unlock_duration_minutes": 0,
+        "unlock_persistence": "permanent"
+      },
+      "unit_id": "ca-app-pub-3380498514301154/3217591518"
+    },
+    "app_open": {
+      "enabled": true,
+      "show_on_cold_start": true,
+      "show_on_resume": true,
+      "minimum_interval_seconds": 14400,
+      "wait_for_app_content_seconds": 2,
+      "do_not_show_during_first_launch": true,
+      "unit_id": "ca-app-pub-3380498514301154/9399856482"
+    }
+  },
+  "safety": {
+    "respect_consent_and_privacy_settings": true,
+    "do_not_show_ads_over_critical_flows": true,
+    "do_not_show_interstitial_during_app_start": true,
+    "do_not_show_interstitial_after_rewarded": true,
+    "disable_ads_on_config_parse_error": false,
+    "debug_test_device_ids": []
+  }
+}
