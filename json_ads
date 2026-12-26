@@ -2,19 +2,18 @@
   "schema_version": 1,
   "config_name": "jamovi_remote_ads",
   "updated_at": "2026-12-26T00:00:00Z",
-  "ads_enabled": true,
+  "ads_enabled": false,
   "test_mode": false,
   "admob": {
-    "app_id": "ca-app-pub-3940256099942544~3347511713",
-    "android_app_id_configured_natively": true,
-    "note": "App ID is configured in AndroidManifest.xml / Flutter Google Mobile Ads setup. It is not an Ad Unit ID."
+    "app_id": "MASUKKAN_APP_ID_ADMOB_ASLI",
+    "android_app_id_configured_natively": true
   },
   "fetch": {
     "enabled": true,
-    "remote_config_url": "REPLACE_WITH_GITHUB_RAW_JSON_URL",
+    "remote_config_url": "https://raw.githubusercontent.com/nuraniriszqi90-beep/jamovi/refs/heads/main/json_ads",
     "refresh_interval_minutes": 2,
     "cache_last_successful_config": true,
-    "use_cached_config_on_network_error": true,
+    "use_cached_config_on_network_error": false,
     "timeout_seconds": 10
   },
   "ads": {
@@ -75,7 +74,7 @@
     "do_not_show_ads_over_critical_flows": true,
     "do_not_show_interstitial_during_app_start": true,
     "do_not_show_interstitial_after_rewarded": true,
-    "disable_ads_on_config_parse_error": false,
+    "disable_ads_on_config_parse_error": true,
     "debug_test_device_ids": []
   }
 }
