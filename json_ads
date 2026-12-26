@@ -2,7 +2,7 @@
   "schema_version": 1,
   "config_name": "jamovi_remote_ads",
   "updated_at": "2026-12-26T00:00:00Z",
-  "ads_enabled": false,
+  "ads_enabled": true,
   "test_mode": false,
   "admob": {
     "app_id": "ca-app-pub-3940256099942544~3347511713",
