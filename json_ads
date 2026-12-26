@@ -12,7 +12,7 @@
   "fetch": {
     "enabled": true,
     "remote_config_url": "REPLACE_WITH_GITHUB_RAW_JSON_URL",
-    "refresh_interval_minutes": 60,
+    "refresh_interval_minutes": 2,
     "cache_last_successful_config": true,
     "use_cached_config_on_network_error": true,
     "timeout_seconds": 10
