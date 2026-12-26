@@ -5,7 +5,7 @@
   "ads_enabled": true,
   "test_mode": false,
   "admob": {
-    "app_id": "REPLACE_WITH_YOUR_ADMOB_APP_ID",
+    "app_id": "ca-app-pub-3940256099942544~3347511713",
     "android_app_id_configured_natively": true,
     "note": "App ID is configured in AndroidManifest.xml / Flutter Google Mobile Ads setup. It is not an Ad Unit ID."
   },
