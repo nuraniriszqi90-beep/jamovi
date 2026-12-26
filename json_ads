@@ -63,7 +63,7 @@
       "enabled": true,
       "show_on_cold_start": true,
       "show_on_resume": true,
-      "minimum_interval_seconds": 14400,
+      "minimum_interval_seconds": 600,
       "wait_for_app_content_seconds": 2,
       "do_not_show_during_first_launch": true,
       "unit_id": "ca-app-pub-3380498514301154/9399856482"
