@@ -40,7 +40,7 @@
     },
     "interstitial": {
       "enabled": true,
-      "show_after_user_interactions": 25,
+      "show_after_user_interactions": 5,
       "minimum_interval_seconds": 180,
       "max_per_session": 5,
       "show_on_app_exit": false,
